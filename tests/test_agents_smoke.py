@@ -5,7 +5,6 @@ import py_compile
 
 import pytest
 
-
 ROOT = Path(__file__).resolve().parents[1]
 AGENTS_DIR = ROOT / "agents"
 AGENT_FILES = sorted(
